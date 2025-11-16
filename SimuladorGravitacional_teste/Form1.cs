@@ -23,7 +23,7 @@ namespace SimuladorGravitacional
             InitializeComponent();
             InicializarUniverso();
         }
-
+        //teste_1
         private void InicializarUniverso()
         {
             universo = Universo.SistemaSolar(
