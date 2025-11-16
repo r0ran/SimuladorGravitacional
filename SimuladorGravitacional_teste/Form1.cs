@@ -29,7 +29,7 @@ namespace SimuladorGravitacional
             TestarConexao();
             AtualizarStatus();
         }
-
+        //teste_1
         private void InicializarUniverso()
         {
             universo = Universo.SistemaSolar(
